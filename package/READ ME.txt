@@ -1,0 +1,149 @@
+RADIO VI
+Request songs, add your own music and choose how often each song plays
+on Flash FM, inside the game.
+======================================================================
+
+
+WHAT YOU NEED
+
+- Windows 10 or 11, 64-bit (tested on Windows 11).
+- A controller, or just the keyboard.
+- Your game already set up for mods, with a "mods" folder.
+
+
+HOW TO INSTALL
+
+1. Close the game.
+2. Copy these two to the game's "mods" folder:
+      RadioVI.dll
+      RadioVI           (the whole folder)
+3. Open the game and tune in to Flash FM. Done!
+
+
+HOW TO USE IT
+
+Hold RB and press LEFT on the D-pad to open the menu (or F3 on the
+keyboard).
+
+Request a song
+   Go to the song and press X. It plays when the song on the air ends.
+   Up to 16 can wait in line. Press X on it again to take it back.
+
+Add your own music
+   1. Go up past the first song, to the search bar, then RIGHT to
+      the +. Press A.
+   2. Choose the file. The newest music files of your PC come first,
+      then your folders and disks.
+   3. Check the name of the song and of the artist, and pick
+      "Add to FLASH FM".
+   It takes less than half a minute and goes on even if you close the
+   menu. A notice tells you when the song is ready. To change its names
+   or remove it, select it and press Start. If you delete its file from
+   RadioVI\added instead, it leaves the list by itself.
+
+Choose how often a song plays
+   Select it and press LEFT or RIGHT: from never to 4x. Press A to save.
+   One or two more songs may still play before the change counts.
+
+Songs with a padlock only open as the story goes on. A notice shows up
+when one opens.
+
+
+FILES IT ACCEPTS
+
+   MP3 ........................... .mp3
+   AAC and Apple Lossless ........ .m4a  .m4b  .aac
+   FLAC .......................... .flac
+   WAV ........................... .wav  (16, 24 or 32 bits)
+   WMA ........................... .wma
+   Opus .......................... .opus  .ogg
+   WebM and Matroska audio ....... .webm  .mka
+
+   Not accepted: .ogg with Vorbis inside, .aiff, videos such as .mp4,
+   and files with copy protection. Convert them to MP3 or FLAC first.
+
+- Length: from 5 seconds to 3 minutes and 51 seconds. Longer songs also
+  work: they end at 3:51 with a soft fade-out.
+- The volume is adjusted by itself, and silence at the start and at the
+  end is left out.
+- Names: up to 60 letters for the song and 60 for the artist.
+- Your files stay as they are: the mod only reads them and keeps its own
+  copy in RadioVI\added
+  Once the song is added, you can move or delete the original file.
+- Windows itself reads the files, and all of the types above were tested
+  on Windows 11. If yours can't read one of them, convert the song to
+  MP3. On the "N" editions of Windows, turn on the free Media Feature
+  Pack first, in the optional features.
+
+
+CONTROLS
+
+   Controller       Keyboard      What it does
+   RB + left ...... F3 .......... opens and closes the menu
+   Up, down ....... Up, down .... goes from song to song
+   Left, right .... Left, right . changes how often the song plays
+   A .............. Enter ....... saves, and picks a button
+   X .............. Insert ...... requests the song, or takes it back
+   Y .............. Home ........ search
+   Start .......... Delete ...... on a song you added: change its names
+                                  or remove it
+   B .............. Backspace ... goes back, and closes the menu
+
+   On the small keyboard: A types, X deletes, Y is the space, B closes
+   it. You can also type on the real keyboard: press Enter when you are
+   done.
+
+
+SETTINGS
+
+Open RadioVI\RadioVI.ini in Notepad: how many songs play before one may
+repeat, the colors, and the volume of the notices. The changes count as
+soon as you save the file, even while the game is running.
+
+
+IF SOMETHING GOES WRONG
+
+- The menu does not open:
+  check that RadioVI.dll and the RadioVI folder are side by side in the
+  "mods" folder.
+- The menu opens, but the radio stays the same:
+  the mod was made for one specific version of the game. On any other
+  version it notices that and changes nothing, so that nothing breaks.
+- "This file can't be read":
+  the type is not on the list above, or the file is damaged. Convert it
+  to MP3 and try again.
+- "FLASH FM can't play this song right now":
+  the station does not have that song available at the moment. Try again
+  later.
+- The request is taking long:
+  some missions hold the station. Your song plays when it is free again.
+- The antivirus complained:
+  the mod is not digitally signed, so Windows may not trust it. Only
+  download it from the mod's page on GitHub and do not turn off your
+  protection. If in doubt, delete the mod, or build it yourself from
+  the source code.
+- Something else:
+  what happened is written in RadioVI\logs\radio.log
+
+
+HOW TO REMOVE
+
+Close the game and delete, from the "mods" folder, the file RadioVI.dll
+and the folder RadioVI. The game goes back to normal.
+The songs you added are in RadioVI\added. Keep that folder if you plan
+to install the mod again.
+
+
+GOOD TO KNOW
+
+- Fan project, unofficial. It is not affiliated with the makers of the
+  game, nor with any artist or record label.
+- The mod includes no music and no files of the game, and does not
+  change any of them. It stays in the "mods" folder. It does not use the
+  internet. Use it at your own risk.
+- Only add music you have the right to use. If you stream or record,
+  your songs are heard there too.
+- The names of songs, artists and the station belong to their owners.
+- Free software, GNU GPL v3.0 or later (LICENSE.txt). The source code is
+  on the mod's page on GitHub. Other credits are in
+  RadioVI\THIRD-PARTY.txt
