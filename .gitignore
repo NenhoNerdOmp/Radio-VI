@@ -1,0 +1,9 @@
+# made by build.ps1
+/build/
+# the compiler you download
+/tools/
+# made by the mod while it runs (added has the songs of each player)
+added/
+logs/
+next.txt
+*.rvm
